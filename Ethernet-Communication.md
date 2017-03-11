@@ -10,6 +10,8 @@ The Ethernet shield I got uses pins 10-13 based on the [V1 specs](https://www.ar
 
 I wanted to have the Arduino use [SSDP](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol) to discover the receiver UPnP information but you need to be able to do UDP multicast for that. However, [it looks like my Ethernet shield has UDP multicast disabled](http://forum.arduino.cc/index.php?topic=19693.0) and I can't find anyone who has multicast working with the Ethernet shield. Examples are always with the wifi shield, which has different specs.
 
+I did find [this one example](https://tkkrlab.nl/wiki/Arduino_UDP_multicast) of multicast with the Ethernet shield but after messing with it for quite some time and failing to get it to function, I moved on.
+
 To avoid getting hung up on that and get the job done, I changed my plan so you have to configure the receiver IP address directly.
 
 This PowerShell script can do that discovery/enumeration using the Windows `UPnPDeviceFinder` API.
